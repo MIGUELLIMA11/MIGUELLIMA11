@@ -2,7 +2,7 @@
 
 ### 👨‍💻 Desenvolvedor Backend Júnior | Foco em Resolução de Problemas & Visão de Negócios
 
-Sou um desenvolvedor focado em criar soluções backend eficientes e estáveis. Atualmente, curso **Análise e Desenvolvimento de Sistemas na SPTech** e sou formado como Técnico pela **ETEC**. 
+Sou um desenvolvedor focado em criar soluções backend eficientes e estáveis. Atualmente, curso **Sistemas de Informação** e sou formado como Técnico pela **ETEC**. 
 
 No meu dia a dia como Estagiário de Sustentação na Vivo, desenvolvi um forte perfil analítico (*troubleshooting*, análise de incidentes em produção) e atuo no modelo **"híbrido + dev"**: traduzindo necessidades técnicas complexas para a linguagem de negócios, ao mesmo tempo em que crio automações, aplicações e gerencio repositórios (Git Azure) em ambiente Linux.
 
